@@ -1,3 +1,5 @@
+
+
 # PCSideBarController
 
 UIViewController which provide navigation via a side bar.
@@ -121,12 +123,15 @@ Here is a quick show :
 Copy sources files Classes/ios/*.{h,m}
 
 -
-PCSideBarController is available through [CocoaPods](http://cocoapods.org), to install
+PCSideBarController is available through [CocoaPods](http://cocoadocs.org), to install
 it simply add the following line to your Podfile:
 
     pod "PCSideBarController"
 
 ## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for details.
+
 ## Author
 
 anoiaque, anoiaque@gmail.com
@@ -134,4 +139,3 @@ anoiaque, anoiaque@gmail.com
 ## License
 
 PCSideBarController is available under the MIT license. See the LICENSE file for more info.
-
